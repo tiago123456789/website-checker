@@ -15,7 +15,4 @@ This is a simple website link checker that uses the Firecrawl API to check all l
 2. Get your API key from [https://firecrawl.dev/](https://firecrawl.dev/)
 3. Go to [https://vercel.com/](https://vercel.com/)
 4. Deploy this repository to Vercel
-5. Go to [https://vercel.com/](https://vercel.com/)
-6. Deploy this repository to Vercel
-7. Go to [https://vercel.com/](https://vercel.com/)
-8. Deploy this repository to Vercel
+
